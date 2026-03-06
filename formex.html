@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enroll in Course</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+section{
+    background:white;
+    width:420px;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+section h1{
+    font-size:28px;
+    margin-bottom:5px;
+}
+
+section p{
+    color:#666;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+
+.course-box{
+    background:#f1f1f1;
+    border-left:5px ;
+    padding:15px;
+    border-radius:6px;
+    margin-bottom:20px;
+}
+
+.course-box strong{
+    display:block;
+    margin-bottom:5px;
+}
+
+
+.form-group{
+    margin-bottom:15px;
+}
+
+label{
+    display:block;
+    font-size:12px;
+    font-weight:bold;
+    margin-bottom:6px;
+    letter-spacing:1px;
+}
+
+input, select{
+    width:100%;
+    padding:12px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    font-size:14px;
+}
+
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    background:black;
+    color:white;
+    font-size:16px;
+    border-radius:6px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#222;
+}
+</style>
+</head>
+
+<body>
+
+<section>
+
+<h1>Enroll in Course</h1>
+<p>Join the best instructors and start learning today.</p>
+
+<div class="course-box">
+<strong>Course: Learn UI Design with Figma</strong>
+<span>Instructor: Daniele Buffa</span>
+</div>
+
+<form>
+
+<div class="form-group">
+<label>FULL NAME</label>
+<input type="text" placeholder="Enter your full name">
+</div>
+
+<div class="form-group">
+<label>EMAIL ADDRESS</label>
+<input type="email" placeholder="name@example.com">
+</div>
+
+<div class="form-group">
+<label>SELECT EXPERIENCE LEVEL</label>
+<select>
+<option>Beginner (0 to 100)</option>
+<option>Intermediate</option>
+<option>Advanced</option>
+</select>
+</div>
+
+<button type="submit">Proceed to Payment →</button>
+
+</form>
+
+</section>
+
+</body>
+</html>
